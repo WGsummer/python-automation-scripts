@@ -1,0 +1,6 @@
+# Python 运维自动化脚本依赖
+# 安装：pip install -r requirements.txt
+
+paramiko>=3.0.0      # SSH 连接（脚本 2、3）
+boto3>=1.28.0        # AWS S3 上传（脚本 4）
+apscheduler>=3.10.0  # 定时任务（可选）
